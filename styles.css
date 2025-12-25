@@ -1,0 +1,88 @@
+.square{
+    background-color: #EBE1D1;
+    max-width: 500px;
+    margin: 20px auto;
+  
+}
+
+.pagebanner{
+    text-align: center;
+    background-color:#C5D89D ;
+
+}
+
+.pagebanner h1{
+    padding-top: 10px;
+    margin-bottom:10px ;
+    color: white;
+}
+
+.searchbar input{
+    margin-bottom: 20px;
+    border-radius: 20px;
+    border: 4px solid #C5D89D;
+    padding: 9px;
+}
+
+.tasks{
+    list-style-type: none;
+    
+
+}
+
+li{
+    border-left: 4px solid #C5D89D;
+    margin-bottom: 40px;
+}
+
+.task{
+    display: inline-block;
+    margin: 10px;
+}
+
+.checkbox{
+    display: inline-block;
+    
+}
+.delete{
+    float: right;
+    padding: 10px;
+    margin: 10px;
+    background-color: #C5D89D;
+    border-radius: 20px;
+}
+
+.add-task{
+    background-color: #C5D89D;
+    padding: 20px;
+    text-align: center;
+}
+
+#add{
+    margin-bottom: 20px;
+    border-radius: 20px;
+    border: 4px solid #C5D89D;
+    padding: 9px;
+}
+
+.addbutton{
+    background-color: #EBE1D1;
+    border-radius: 20px;
+    padding: 10px;
+    border: 4px solid #C5D89D;
+    font-weight: bolder;
+}
+
+.cmtask{
+    background-color: #EBE1D1;
+    padding: 5px;
+    border-radius: 2cqmax;
+}
+
+body{
+    background-color: #9CAB84;
+}
+
+.cmtask{
+    border: 4px solid  #EBE1D1;
+}
